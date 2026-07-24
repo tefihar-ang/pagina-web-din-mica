@@ -1,0 +1,596 @@
+/*====================== ESTILOS GENERALES ======================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:linear-gradient(135deg,#fff6fb,#ffe9f3,#fffef8);
+    color:#333;
+    line-height:1.6;
+}
+
+/*====================== HEADER ======================*/
+
+header{
+    background:linear-gradient(135deg,#ff4fa3,#ff87c4,#ffb6d9);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+    text-shadow:2px 2px 5px rgba(0,0,0,.2);
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+/*====================== MENÚ ======================*/
+
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    padding:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:#d63384;
+    font-size:18px;
+    font-weight:bold;
+    padding:10px 18px;
+    border-radius:30px;
+    transition:.35s;
+}
+
+nav a:hover{
+    background:#ff4fa3;
+    color:white;
+    transform:translateY(-3px);
+}
+
+/*====================== BUSCADOR ======================*/
+
+.search-bar{
+    width:90%;
+    max-width:750px;
+    margin:35px auto;
+    background:white;
+    padding:18px;
+    border-radius:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.search-bar input{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:16px;
+    font-size:17px;
+    border-radius:30px;
+    background:#fff4f9;
+}
+
+.search-bar input:focus{
+    box-shadow:0 0 10px #ff69b4;
+}
+
+/*====================== CARRUSEL ======================*/
+
+.carousel{
+    width:95%;
+    max-width:1300px;
+    height:500px;
+    margin:30px auto;
+    overflow:hidden;
+    border-radius:25px;
+    position:relative;
+    box-shadow:0 12px 35px rgba(0,0,0,.2);
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    opacity:0;
+    transition:opacity 1s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform 6s;
+}
+
+.slide.active img{
+    transform:scale(1.08);
+}
+
+/*====================== TARJETAS ======================*/
+
+.cards{
+    width:90%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+.card-content{
+    padding:22px;
+}
+
+.card-content h3{
+    color:#d63384;
+    margin-bottom:10px;
+    font-size:1.4rem;
+}
+
+.card-content p{
+    color:#666;
+    margin-bottom:15px;
+}
+
+/*====================== BOTONES ======================*/
+
+button{
+    background:linear-gradient(135deg,#ff4fa3,#d63384);
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.35s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(214,51,132,.4);
+}
+
+.btn-edit{
+    background:linear-gradient(135deg,#ffc107,#ff9800);
+    color:black;
+}
+
+.btn-delete{
+    background:linear-gradient(135deg,#ff4b5c,#d00032);
+}
+
+/*====================== FORMULARIOS ======================*/
+
+form{
+    width:90%;
+    max-width:700px;
+    margin:50px auto;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:2px solid #eee;
+    border-radius:10px;
+    font-size:16px;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border-color:#ff4fa3;
+    outline:none;
+    box-shadow:0 0 10px rgba(255,79,163,.3);
+}
+
+/*====================== TABLAS ======================*/
+
+table{
+    width:95%;
+    margin:40px auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+table th{
+    background:#d63384;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+table tr:hover{
+    background:#fff3f8;
+}
+
+/*====================== FOOTER ======================*/
+
+footer{
+    background:linear-gradient(135deg,#d63384,#ff69b4);
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:60px;
+}
+
+footer p{
+    font-size:17px;
+}
+
+/*====================== SCROLL ======================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff69b4;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ffeaf5;
+}
+
+/*====================== ANIMACIONES ======================*/
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.card,
+form,
+.carousel{
+    animation:aparecer .8s ease;
+}
+
+/*====================== RESPONSIVE GENERAL ======================*/
+
+@media(max-width:900px){
+
+    header h1{
+        font-size:2.3rem;
+    }
+
+    .carousel{
+        height:350px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-wrap:wrap;
+        gap:12px;
+    }
+
+    nav a{
+        font-size:16px;
+    }
+
+    .carousel{
+        height:260px;
+    }
+
+    .search-bar{
+        width:95%;
+        border-radius:20px;
+    }
+
+    .search-bar input{
+        font-size:15px;
+    }
+
+    header{
+        padding:50px 15px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .carousel{
+        height:220px;
+    }
+
+    button{
+        width:100%;
+    }
+
+    form{
+        padding:20px;
+    }
+
+}
+
+/*====================== ALERTAS / MENSAJES ======================*/
+
+.alerta{
+    width:90%;
+    max-width:700px;
+    margin:20px auto;
+    padding:15px 20px;
+    border-radius:10px;
+    font-weight:bold;
+    text-align:center;
+    animation:aparecer .5s ease;
+}
+
+.alerta-error{
+    background:#ffe0e6;
+    color:#d00032;
+    border:2px solid #ff4b5c;
+}
+
+.alerta-exito{
+    background:#e6ffe9;
+    color:#1a7d2e;
+    border:2px solid #2ecc71;
+}
+
+/*====================== PAGINACIÓN ======================*/
+
+.paginacion{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin:40px auto;
+}
+
+.paginacion a,
+.paginacion span{
+    text-decoration:none;
+    color:#d63384;
+    font-weight:bold;
+    padding:10px 18px;
+    border-radius:30px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.paginacion a:hover{
+    background:#ff4fa3;
+    color:white;
+    transform:translateY(-3px);
+}
+
+.paginacion .actual{
+    background:#d63384;
+    color:white;
+}
+
+/*====================== TABLAS RESPONSIVE ======================*/
+
+.tabla-scroll{
+    width:95%;
+    margin:40px auto;
+    overflow-x:auto;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+.tabla-scroll table{
+    width:100%;
+    margin:0;
+    box-shadow:none;
+    border-radius:0;
+}
+
+/*====================== ACCESIBILIDAD: FOCO VISIBLE ======================*/
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible{
+    outline:3px solid #ff4fa3;
+    outline-offset:3px;
+}
+
+nav a:focus-visible{
+    background:#ff4fa3;
+    color:white;
+    transform:translateY(-3px);
+}
+
+/*====================== TARJETA DE RECETA CENTRADA ======================*/
+
+.receta-card{
+    width:90%;
+    max-width:850px;
+    margin:50px auto;
+    background:white;
+    border-radius:30px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.receta-top{
+    display:grid;
+    grid-template-columns:260px 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+.receta-foto img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:50% 50% 45% 55% / 55% 45% 55% 45%;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.receta-categoria{
+    color:#ff4fa3;
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-size:.85rem;
+}
+
+.receta-datos h2{
+    font-size:1.9rem;
+    margin:6px 0 18px;
+    color:#333;
+}
+
+.receta-datos h4{
+    color:#d63384;
+    margin-bottom:10px;
+}
+
+.lista-ingredientes{
+    list-style:none;
+    padding:0;
+}
+
+.lista-ingredientes li{
+    padding:6px 0 6px 26px;
+    position:relative;
+    color:#555;
+}
+
+.lista-ingredientes li::before{
+    content:"•";
+    color:#ff4fa3;
+    font-size:1.4rem;
+    position:absolute;
+    left:0;
+    top:0;
+}
+
+/*====================== RECUADRO DE INFO ======================*/
+
+.receta-info-box{
+    background:linear-gradient(135deg,#fff3cd,#ffe4a8);
+    border-radius:18px;
+    padding:20px 25px;
+    margin:30px 0;
+}
+
+.receta-info-box h4{
+    color:#8a5a00;
+    margin-bottom:12px;
+}
+
+.info-grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.info-grid div{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+
+.info-grid span{
+    font-size:.85rem;
+    color:#8a5a00;
+}
+
+.info-grid strong{
+    font-size:1.15rem;
+    color:#5c3d00;
+}
+
+/*====================== PREPARACIÓN ======================*/
+
+.receta-preparacion h4{
+    color:#d63384;
+    margin-bottom:10px;
+}
+
+.receta-preparacion p{
+    color:#555;
+    line-height:1.8;
+}
+
+@media(max-width:600px){
+    .receta-card{
+        padding:22px;
+    }
+    .receta-top{
+        grid-template-columns:1fr;
+    }
+    .receta-foto img{
+        border-radius:30px;
+    }
+}
